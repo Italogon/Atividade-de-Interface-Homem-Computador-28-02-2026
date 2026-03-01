@@ -1,0 +1,84 @@
+:root {
+    --primary-color: #0056b3;
+    --error-color: #d32f2f;
+    --bg-color: #f4f7f6;
+    --text-color: #333;
+    --border-color: #ccc;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+h1 { text-align: center; margin-bottom: 25px; }
+
+fieldset {
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    margin-bottom: 20px;
+    padding: 15px;
+}
+
+legend { font-weight: bold; padding: 0 5px; }
+
+.field { margin-bottom: 15px; display: flex; flex-direction: column; }
+
+label { margin-bottom: 5px; font-size: 0.9em; }
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+.field-group { display: grid; grid-template-columns: 1fr 2fr; gap: 10px; }
+
+.primary-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.primary-btn:hover { background-color: #004494; }
+
+input:invalid:not(:placeholder-shown) { border: 2px solid var(--error-color); }
+
+.error-msg {
+    color: var(--error-color);
+    font-size: 0.8em;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.hidden { display: none; }
+.secondary-btn {
+    background: none;
+    border: none;
+    color: var(--primary-color);
+    cursor: pointer;
+    text-decoration: underline;
+    margin-bottom: 10px;
+}
